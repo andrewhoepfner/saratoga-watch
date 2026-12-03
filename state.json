@@ -226,10 +226,10 @@
  },
  "failures": {
   "311": 0,
-  "DOB page": 1,
+  "DOB page": 0,
   "DOB records": 0
  },
- "last_checked": "2026-12-02T19:49-05:00",
+ "last_checked": "2026-12-02T21:30-05:00",
  "last_heartbeat": "2026-12-02 evening",
  "missing": {
   "311": [],
