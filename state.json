@@ -229,15 +229,14 @@
   "DOB page": 0,
   "DOB records": 0
  },
- "last_checked": "2026-12-17T09:30-05:00",
- "last_heartbeat": "2026-12-17 morning",
+ "last_checked": "2026-12-17T21:30-05:00",
+ "last_heartbeat": "2026-12-17 evening",
  "missing": {
   "311": [],
   "DOB page": [],
   "DOB records": []
  },
  "slots_done": [
-  "2026-12-07 evening",
   "2026-12-08 morning",
   "2026-12-08 evening",
   "2026-12-09 morning",
@@ -256,7 +255,8 @@
   "2026-12-15 evening",
   "2026-12-16 morning",
   "2026-12-16 evening",
-  "2026-12-17 morning"
+  "2026-12-17 morning",
+  "2026-12-17 evening"
  ],
  "sources": {
   "311": {
