@@ -91,6 +91,20 @@
     "label": "311 #71121837",
     "status": "Closed",
     "what": "HEAT/HOT WATER / APARTMENT ONLY / HPD"
+   },
+   "71569985": {
+    "date": "2026-12-22 19:02",
+    "detail": "",
+    "label": "311 #71569985",
+    "status": "In Progress",
+    "what": "Heat/Hot Water / Apartment Only / HPD"
+   },
+   "71570008": {
+    "date": "2026-12-22 19:01",
+    "detail": "",
+    "label": "311 #71570008",
+    "status": "In Progress",
+    "what": "Heat/Hot Water / Apartment Only / HPD"
    }
   },
   "DOB page": {
@@ -229,7 +243,7 @@
   "DOB page": 0,
   "DOB records": 0
  },
- "last_checked": "2026-12-23T21:30-05:00",
+ "last_checked": "2026-12-24T09:30-05:00",
  "last_heartbeat": "2026-12-23 evening",
  "missing": {
   "311": [],
@@ -237,7 +251,6 @@
   "DOB records": []
  },
  "slots_done": [
-  "2026-12-14 morning",
   "2026-12-14 evening",
   "2026-12-15 morning",
   "2026-12-15 evening",
@@ -256,7 +269,8 @@
   "2026-12-22 morning",
   "2026-12-22 evening",
   "2026-12-23 morning",
-  "2026-12-23 evening"
+  "2026-12-23 evening",
+  "2026-12-24 morning"
  ],
  "sources": {
   "311": {
@@ -272,7 +286,9 @@
    "70187042": "d6eca9d0e2a0",
    "70538930": "2cceff881779",
    "70592993": "b7b5204297b5",
-   "71121837": "f26fe89d478a"
+   "71121837": "f26fe89d478a",
+   "71569985": "5cfbdb195186",
+   "71570008": "5cfbdb195186"
   },
   "DOB page": {
    "3062964": "90bae8756830",
