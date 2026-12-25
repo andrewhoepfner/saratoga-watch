@@ -94,14 +94,14 @@
    },
    "71569985": {
     "date": "2026-12-22 19:02",
-    "detail": "",
+    "detail": "The Department of Housing Preservation and Development (HPD) has identified this as duplicate request of a building-wide condition already reported by you or another anonymous caller. That service request is still open. This request will remain open until the original request is closed.",
     "label": "311 #71569985",
     "status": "In Progress",
     "what": "Heat/Hot Water / Apartment Only / HPD"
    },
    "71570008": {
     "date": "2026-12-22 19:01",
-    "detail": "",
+    "detail": "The Department of Housing Preservation and Development (HPD) will try to notify the property owner about your service request. You should also report the condition directly to the property owner or their representative and provide access for repairs. HPD will not close the service request based on any response from the owner.  HPD may try to call you to find out if the condition was fixed. If you say it was fixed, HPD will close the request. If the condition wasn\u00e2\u0080\u0099t fixed or HPD can\u00e2\u0080\u0099t reach you, an HPD inspector will attempt to inspect the condition.",
     "label": "311 #71570008",
     "status": "In Progress",
     "what": "Heat/Hot Water / Apartment Only / HPD"
@@ -243,7 +243,7 @@
   "DOB page": 0,
   "DOB records": 0
  },
- "last_checked": "2026-12-24T21:30-05:00",
+ "last_checked": "2026-12-25T09:30-05:00",
  "last_heartbeat": "2026-12-24 evening",
  "missing": {
   "311": [],
@@ -251,7 +251,6 @@
   "DOB records": []
  },
  "slots_done": [
-  "2026-12-15 morning",
   "2026-12-15 evening",
   "2026-12-16 morning",
   "2026-12-16 evening",
@@ -270,7 +269,8 @@
   "2026-12-23 morning",
   "2026-12-23 evening",
   "2026-12-24 morning",
-  "2026-12-24 evening"
+  "2026-12-24 evening",
+  "2026-12-25 morning"
  ],
  "sources": {
   "311": {
@@ -287,8 +287,8 @@
    "70538930": "2cceff881779",
    "70592993": "b7b5204297b5",
    "71121837": "f26fe89d478a",
-   "71569985": "5cfbdb195186",
-   "71570008": "5cfbdb195186"
+   "71569985": "e341d8936dc8",
+   "71570008": "4d6a39238837"
   },
   "DOB page": {
    "3062964": "90bae8756830",
