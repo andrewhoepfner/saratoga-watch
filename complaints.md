@@ -1,6 +1,6 @@
 # 17 Saratoga Ave: complaint records
 
-Last checked Dec 29, 2026 09:30 PM New York time. Newest first.
+Last checked Dec 30, 2026 09:30 AM New York time. Newest first.
 
 ## 311 complaints at 17 Saratoga (since Jan 2025)
 
@@ -8,8 +8,8 @@ Last checked Dec 29, 2026 09:30 PM New York time. Newest first.
 
 | Number | Date | What | Status | Outcome |
 |---|---|---|---|---|
-| 71594995 | 2026-12-25 10:58 | Heat/Hot Water / Apartment Only / HPD | In Progress | The Department of Housing Preservation and Development (HPD) has identified this as duplicate request of a building-wide condition already reported by you or another anonymous caller. That service request is still open. This request will remain open until the original request is closed. |
-| 71600330 | 2026-12-25 10:58 | Heat/Hot Water / Apartment Only / HPD | In Progress | The Department of Housing Preservation and Development (HPD) will try to notify the property owner about your service request. You should also report the condition directly to the property owner or their representative and provide access for repairs. HPD will not close the service request based on any response from the owner.  HPD may try to call you to find out if the condition was fixed. If you say it was fixed, HPD will close the request. If the condition wasnât fixed or HPD canât reach you, an HPD inspector will attempt to inspect the condition. |
+| 71594995 | 2026-12-25 10:58 | Heat/Hot Water / Apartment Only / HPD | Closed | The Department of Housing Preservation and Development (HPD) attempted to conduct an inspection but couldn't confirm the status of the condition by phone or inspection.  You can check HPD Online to see if there are any open heat or hot water violations for the building at hpdonline.nyc.gov.  This service request is closed. If you still need an inspection, please file a new request. |
+| 71600330 | 2026-12-25 10:58 | Heat/Hot Water / Apartment Only / HPD | Closed | The Department of Housing Preservation and Development (HPD) attempted to conduct an inspection but couldn't confirm the status of the condition by phone or inspection.  You can check HPD Online to see if there are any open heat or hot water violations for the building at hpdonline.nyc.gov.  This service request is closed. If you still need an inspection, please file a new request. |
 | 71569985 | 2026-12-22 19:02 | Heat/Hot Water / Apartment Only / HPD | Closed | The Department of Housing Preservation and Development (HPD) attempted to conduct an inspection but couldn't confirm the status of the condition by phone or inspection.  You can check HPD Online to see if there are any open heat or hot water violations for the building at hpdonline.nyc.gov.  This service request is closed. If you still need an inspection, please file a new request. |
 | 71570008 | 2026-12-22 19:01 | Heat/Hot Water / Apartment Only / HPD | Closed | The Department of Housing Preservation and Development (HPD) attempted to conduct an inspection but couldn't confirm the status of the condition by phone or inspection.  You can check HPD Online to see if there are any open heat or hot water violations for the building at hpdonline.nyc.gov.  This service request is closed. If you still need an inspection, please file a new request. |
 | 71121837 | 2026-11-14 09:25 | HEAT/HOT WATER / APARTMENT ONLY / HPD | Closed | The Department of Housing Preservation and Development was not able to gain access to your apartment or others in the building to inspect for a lack of heat or hot water. The complaint has been closed. If the condition still exists, please file a new complaint. |
