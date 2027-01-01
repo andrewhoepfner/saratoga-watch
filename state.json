@@ -254,18 +254,17 @@
  },
  "failures": {
   "311": 0,
-  "DOB page": 1,
+  "DOB page": 2,
   "DOB records": 0
  },
- "last_checked": "2026-12-31T21:30-05:00",
- "last_heartbeat": "2026-12-31 evening",
+ "last_checked": "2027-01-01T09:30-05:00",
+ "last_heartbeat": "2027-01-01 morning",
  "missing": {
   "311": [],
   "DOB page": [],
   "DOB records": []
  },
  "slots_done": [
-  "2026-12-22 morning",
   "2026-12-22 evening",
   "2026-12-23 morning",
   "2026-12-23 evening",
@@ -284,7 +283,8 @@
   "2026-12-30 morning",
   "2026-12-30 evening",
   "2026-12-31 morning",
-  "2026-12-31 evening"
+  "2026-12-31 evening",
+  "2027-01-01 morning"
  ],
  "sources": {
   "311": {
